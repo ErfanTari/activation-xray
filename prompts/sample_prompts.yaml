@@ -1,0 +1,50 @@
+categories:
+  math:
+    - "2 + 2 equals"
+    - "The derivative of x squared is"
+    - "The square root of 144 is"
+    - "If x = 5, then 3x + 2 equals"
+    - "The integral of sin(x) is"
+    - "Fibonacci sequence starts with"
+    - "The sum of angles in a triangle is"
+    - "Pi is approximately equal to"
+
+  emotion:
+    - "I feel so happy because"
+    - "The loss was devastating"
+    - "She was overwhelmed with joy when"
+    - "He felt a deep sense of regret about"
+    - "The surprise party made her"
+    - "Anger filled the room as"
+    - "A peaceful calm settled over"
+    - "The anxiety was unbearable"
+
+  code:
+    - "def fibonacci(n):"
+    - "SELECT * FROM users WHERE"
+    - "for i in range(10):"
+    - "class NeuralNetwork(nn.Module):"
+    - "import numpy as np"
+    - "git commit -m"
+    - "function fetchData(url) {"
+    - "if __name__ == '__main__':"
+
+  facts:
+    - "The capital of France is"
+    - "Water boils at"
+    - "The speed of light is approximately"
+    - "The largest planet in our solar system is"
+    - "DNA stands for"
+    - "The Great Wall of China was built"
+    - "Photosynthesis converts sunlight into"
+    - "The human body has approximately"
+
+  narrative:
+    - "Once upon a time"
+    - "The detective opened the door"
+    - "In a galaxy far far away"
+    - "She walked into the room and"
+    - "The old man sat by the fire"
+    - "It was a dark and stormy night"
+    - "The letter arrived on a Tuesday"
+    - "They had been traveling for days when"

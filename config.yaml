@@ -1,0 +1,19 @@
+model:
+  name: "gpt2"                    # Options: "gpt2", "gemma-2-2b"
+  device: "auto"                  # "auto", "cpu", "cuda", "mps"
+
+extraction:
+  layers: "all"                   # "all" or list like [0, 3, 6, 11]
+  components:
+    - "residual_post"             # Residual stream after each layer
+    - "mlp_out"                   # MLP output per layer
+    - "attn_out"                  # Attention output per layer
+    - "attn_patterns"             # Attention weight matrices
+
+visualization:
+  reduction_method: "pca"         # "pca", "umap", "tsne"
+  n_components: 3                 # 2 or 3 for visualization
+  colormap: "viridis"
+
+output:
+  save_dir: "outputs"             # Directory for saved tensors and figures
